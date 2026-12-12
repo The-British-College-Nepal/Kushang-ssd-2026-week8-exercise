@@ -39,17 +39,18 @@ public class Census {
         return people.size();
     }
 
-    public int countMales() {
-        // TODO (Issue #1): Count people where person.isMale() is true
-        int count = 0;
-        for (Person person : people) {
-            if (person.isMale()) {
-                count++;
-            }
+public int countMales() {
+    // TODO (Issue #1): Count people where person.isMale() is true
+    int count = 0;
+
+    for (Person person : people) {
+        if (person.isMale()) {
+            count++;
         }
-        return count;
     }
 
+    return count;
+}
     public int countFemales() {
         // TODO (Issue #1): Return countPeople() - countMales()
         return countPeople() - countMales();
@@ -74,9 +75,11 @@ public class Census {
     public String toString() {
         StringBuilder buffer = new StringBuilder();
         buffer.append("People in census\n----------------\n");
+
         for (Person person : people) {
             buffer.append(person).append("\n");
         }
+
         buffer.append("----------------\n");
         return buffer.toString();
     }
