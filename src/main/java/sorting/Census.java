@@ -39,19 +39,18 @@ public class Census {
         return people.size();
     }
 
-    public int countMales() {
-        // TODO (Issue #1): Count people where person.isMale() is true
-        int count = 0;
+public int countMales() {
+    // TODO (Issue #1): Count people where person.isMale() is true
+    int count = 0;
 
-        for (Person person : people) {
-            if (person.isMale()) {
-                count++;
-            }
+    for (Person person : people) {
+        if (person.isMale()) {
+            count++;
         }
-
-        return count;
     }
 
+    return count;
+}
     public int countFemales() {
         // TODO (Issue #1): Return countPeople() - countMales()
         return countPeople() - countMales();
